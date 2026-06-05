@@ -68,6 +68,7 @@ xcopy .claude /path/to/your/project/.claude/ /E /I
 - **[Debugger Skill Guide](docs/debugger-skill.md)** - Verify frontend changes using Playwright MCP
 - **[Create Plan Command](docs/create-plan.md)** - Generate structured implementation plans with multi-agent review
 - **[Run Plan Command](docs/run-plan.md)** - Execute plan files sequentially using background agents with automatic validation
+- **[Beginners Workflows](docs/beginners-workflows.md)** - Beginner-friendly chain of commands taking an idea to working code: `/create-prd` → `/create-design` → `/create-plan` → `/run-plan`
 
 ---
 
